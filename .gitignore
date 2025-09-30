@@ -1,0 +1,21 @@
+# Ignore SQLite database files
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE settings (optional but common)
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
